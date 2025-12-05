@@ -27,7 +27,7 @@ ynh_app_setting_set_default --key=banner --value=""
 #=================================================
 ynh_script_progression "Upgrading dependencies..."
 
-ynh_hide_warnings curl -fsSL https://crystal-lang.org/install.sh | bash -s -- --channel=stable
+ynh_hide_warnings curl -fsSL https://crystal-lang.org/install.sh | bash -s -- --version=1.16
 
 #=================================================
 # DOWNLOAD, CHECK AND UNPACK SOURCE

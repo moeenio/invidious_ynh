@@ -22,7 +22,7 @@ ynh_restore "$install_dir"
 #=================================================
 ynh_script_progression "Reinstalling dependencies..."
 
-ynh_hide_warnings curl -fsSL https://crystal-lang.org/install.sh | bash -s -- --channel=stable
+ynh_hide_warnings curl -fsSL https://crystal-lang.org/install.sh | bash -s -- --version=1.16
 
 #=================================================
 # RESTORE THE POSTGRESQL DATABASE
